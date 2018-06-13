@@ -9,6 +9,7 @@ Welcome to the sobirania-tecnologica wiki!
 * Tecnologies
   * Blockchain com funciona
   * Blockchain impacte ecològic
+  * FairCoin
   * Intel-ligència artificial
   * ERP oberts
   * Internet descentralitzat i distribuït
