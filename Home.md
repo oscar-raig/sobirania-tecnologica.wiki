@@ -2,8 +2,6 @@ Welcome to the sobirania-tecnologica wiki!
 * Privacitat de les dades
   * Big Data
   * T-Mobilitat
-* Educació
-* Tecnologia i gènere
 * Censura a Internet
   * Com evitar la censura
   * Neutralitat a la xarxa
@@ -15,8 +13,14 @@ Welcome to the sobirania-tecnologica wiki!
   * ERP oberts
   * Internet descentralitzat i distribuït
   * Gamificació
+* República catalana
+  * Com podriem ser sobirans en una RC
 * Grans esdeviniments, grans companyies
   * MWC
   * Els cinc grans d'internet
 * Tecnològia i cures
-* Comerç i tecnologia, cooperativisme
+* Tecnologia i gènere
+* Tecnologia i educació
+* Tecnologia i cooperativisme
+* Tecnologia i ètica
+  * Robots
