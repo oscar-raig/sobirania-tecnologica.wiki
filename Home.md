@@ -9,7 +9,8 @@ Welcome to the sobirania-tecnologica wiki!
   * Neutralitat a la xarxa
 * Llicències digitals
 * Tecnologies
-  * Blockchain
+  * Blockchain com funciona
+  * Blockchain impacte ecològic
   * Intel-ligència artificial
   * ERP oberts
   * Internet descentralitzat i distribuït
