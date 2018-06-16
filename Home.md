@@ -28,3 +28,4 @@ Welcome to the sobirania-tecnologica wiki!
 * Associacions i cooperatives
   * Pangea https://pangea.org
     Ofereix serveis informàtcs ètics i solidaris.
+  * guifi.net: ofereix serveix de voip, dns   
