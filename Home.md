@@ -25,6 +25,8 @@ Welcome to the sobirania-tecnologica wiki!
 * Tecnologia i gènere
 * Tecnologia i educació
 * Tecnologia i cooperativisme
+  * Article sobre cooperativisme en el llibre Sobirania Tecnologica Vol 2. https://sobtec.gitbooks.io/sobtec2/or/content/06cooperatives.html
+    
 * Tecnologia i ètica
   * Robots
 * Associacions i cooperatives
