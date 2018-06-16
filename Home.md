@@ -19,9 +19,12 @@ Welcome to the sobirania-tecnologica wiki!
 * Grans esdeviniments, grans companyies
   * MWC
   * Els cinc grans d'internet
-* Tecnològia i cures
+* Tecnologia i cures
 * Tecnologia i gènere
 * Tecnologia i educació
 * Tecnologia i cooperativisme
 * Tecnologia i ètica
   * Robots
+* Associacions i cooperatives
+  * Pangea https://pangea.org
+    Ofereix serveis informàtcs ètics i solidaris.
