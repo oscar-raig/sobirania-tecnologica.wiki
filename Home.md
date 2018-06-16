@@ -5,6 +5,8 @@ Welcome to the sobirania-tecnologica wiki!
 * Censura a Internet
   * Com evitar la censura
   * Neutralitat a la xarxa
+  * Recursos sobre la censura a Internet
+    * Hackers de 1 d'Octubre. Reportatge de 20 minuts sobre la censura a internet. https://www.youtube.com/watch?v=2q7Dg9YlinI
 * Llicències digitals
 * Tecnologies
   * Blockchain com funciona
